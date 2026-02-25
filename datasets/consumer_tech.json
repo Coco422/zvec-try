@@ -1,0 +1,121 @@
+{
+  "name": "consumer_tech_cn_en",
+  "description": "消费电子与家庭数字生活语料，中文为主，包含少量英文文档。",
+  "docs": [
+    {
+      "id": "ctech_001",
+      "lang": "zh",
+      "text": "冬天手机掉电快时，可以关闭高刷新率、降低亮度、避免长时间低温暴露，并在室内再充电。"
+    },
+    {
+      "id": "ctech_002",
+      "lang": "zh",
+      "text": "家庭 Mesh 路由器节点应放在走廊开阔位置，避免被金属柜和厚墙遮挡。"
+    },
+    {
+      "id": "ctech_003",
+      "lang": "zh",
+      "text": "电动车日常充电建议维持在 20% 到 80%，长途前再充满，可减缓电池老化。"
+    },
+    {
+      "id": "ctech_004",
+      "lang": "zh",
+      "text": "空气净化器选购要看 CADR 与房间面积匹配，滤网更换周期也要计入成本。"
+    },
+    {
+      "id": "ctech_005",
+      "lang": "zh",
+      "text": "地铁通勤优先选择主动降噪耳机，重点看佩戴舒适度、续航和通话降噪。"
+    },
+    {
+      "id": "ctech_006",
+      "lang": "zh",
+      "text": "家庭 NAS 备份建议采用 3-2-1 策略：3 份数据、2 种介质、1 份异地备份。"
+    },
+    {
+      "id": "ctech_007",
+      "lang": "en",
+      "text": "Laptop thermal throttling can be reduced by cleaning dust from fans and replacing dried thermal paste."
+    },
+    {
+      "id": "ctech_008",
+      "lang": "zh",
+      "text": "机械键盘轴体选择可先区分线性轴和段落轴，再根据打字与游戏场景决定。"
+    },
+    {
+      "id": "ctech_009",
+      "lang": "en",
+      "text": "For account security, passkeys are generally safer than SMS-only two-factor authentication."
+    },
+    {
+      "id": "ctech_010",
+      "lang": "zh",
+      "text": "OLED 屏幕防止烧屏可开启像素偏移、降低静态 UI 停留时间并设置自动息屏。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "ctech_q01",
+      "direction": "zh->zh",
+      "text": "天气很冷时手机电量掉得特别快，怎么缓解？",
+      "expected_doc_ids": ["ctech_001"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q02",
+      "direction": "en->zh",
+      "text": "How can I keep an EV battery healthy for many years?",
+      "expected_doc_ids": ["ctech_003"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q03",
+      "direction": "zh->zh",
+      "text": "每天坐地铁，想买降噪耳机，最该关注什么？",
+      "expected_doc_ids": ["ctech_005"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q04",
+      "direction": "en->zh",
+      "text": "What is the 3-2-1 backup strategy for a home NAS?",
+      "expected_doc_ids": ["ctech_006"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q05",
+      "direction": "zh->en",
+      "text": "游戏本经常过热降频，通常怎么处理？",
+      "expected_doc_ids": ["ctech_007"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q06",
+      "direction": "zh->en",
+      "text": "不想只用短信验证码，有没有更安全的登录方式？",
+      "expected_doc_ids": ["ctech_009"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q07",
+      "direction": "en->zh",
+      "text": "Any practical tips to avoid OLED burn-in on screens?",
+      "expected_doc_ids": ["ctech_010"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q08",
+      "direction": "zh->zh",
+      "text": "mesh 路由器的子节点放在哪里信号更稳？",
+      "expected_doc_ids": ["ctech_002"],
+      "topk": 3
+    },
+    {
+      "id": "ctech_q09",
+      "direction": "zh->zh",
+      "text": "买空气净化器为什么要看 CADR？",
+      "expected_doc_ids": ["ctech_004"],
+      "topk": 3
+    }
+  ]
+}

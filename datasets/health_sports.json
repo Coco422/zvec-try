@@ -1,0 +1,121 @@
+{
+  "name": "health_sports_cn_en",
+  "description": "健康与运动实践语料，强调可执行建议和训练安全。",
+  "docs": [
+    {
+      "id": "health_001",
+      "lang": "zh",
+      "text": "跑步前进行 8 到 10 分钟动态热身，可提升关节活动度并降低受伤风险。"
+    },
+    {
+      "id": "health_002",
+      "lang": "zh",
+      "text": "力量训练增肌通常依赖渐进超负荷，即逐步增加重量、组数或训练密度。"
+    },
+    {
+      "id": "health_003",
+      "lang": "zh",
+      "text": "睡眠卫生建议固定入睡和起床时间，睡前减少强光和高咖啡因摄入。"
+    },
+    {
+      "id": "health_004",
+      "lang": "en",
+      "text": "A practical hydration target is around 30 to 35 milliliters of water per kilogram of body weight daily."
+    },
+    {
+      "id": "health_005",
+      "lang": "zh",
+      "text": "久坐办公人群建议每小时起身活动 3 到 5 分钟，配合肩颈拉伸。"
+    },
+    {
+      "id": "health_006",
+      "lang": "zh",
+      "text": "控糖早餐可优先选择低 GI 主食并搭配蛋白质，有助于延缓饥饿感。"
+    },
+    {
+      "id": "health_007",
+      "lang": "zh",
+      "text": "HIIT 训练一般每周 2 次较为稳妥，中间至少间隔一天恢复。"
+    },
+    {
+      "id": "health_008",
+      "lang": "en",
+      "text": "If pain is sharp and localized during training, stop immediately and assess before continuing."
+    },
+    {
+      "id": "health_009",
+      "lang": "zh",
+      "text": "马拉松补给通常可从开跑后 45 分钟开始，每 30 到 45 分钟补一次能量胶。"
+    },
+    {
+      "id": "health_010",
+      "lang": "zh",
+      "text": "每天 10 分钟呼吸冥想有助于降低心理压力，并提升专注恢复速度。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "health_q01",
+      "direction": "en->zh",
+      "text": "What warm-up duration is recommended before running?",
+      "expected_doc_ids": ["health_001"],
+      "topk": 3
+    },
+    {
+      "id": "health_q02",
+      "direction": "zh->en",
+      "text": "每天喝水量有没有按体重估算的通用方法？",
+      "expected_doc_ids": ["health_004"],
+      "topk": 3
+    },
+    {
+      "id": "health_q03",
+      "direction": "en->en",
+      "text": "If I feel sharp knee pain during squats, should I continue training?",
+      "expected_doc_ids": ["health_008"],
+      "topk": 3
+    },
+    {
+      "id": "health_q04",
+      "direction": "zh->zh",
+      "text": "马拉松比赛时大概多久补给一次能量胶？",
+      "expected_doc_ids": ["health_009"],
+      "topk": 3
+    },
+    {
+      "id": "health_q05",
+      "direction": "en->zh",
+      "text": "How can desk workers reduce neck and shoulder stiffness?",
+      "expected_doc_ids": ["health_005"],
+      "topk": 3
+    },
+    {
+      "id": "health_q06",
+      "direction": "zh->zh",
+      "text": "高强度间歇训练一周做几次比较安全？",
+      "expected_doc_ids": ["health_007"],
+      "topk": 3
+    },
+    {
+      "id": "health_q07",
+      "direction": "en->zh",
+      "text": "How does a consistent bedtime improve recovery and sleep quality?",
+      "expected_doc_ids": ["health_003"],
+      "topk": 3
+    },
+    {
+      "id": "health_q08",
+      "direction": "zh->zh",
+      "text": "想缓解日常焦虑，有没有很短的冥想建议？",
+      "expected_doc_ids": ["health_010"],
+      "topk": 3
+    },
+    {
+      "id": "health_q09",
+      "direction": "zh->zh",
+      "text": "低 GI 早餐为什么更抗饿？",
+      "expected_doc_ids": ["health_006"],
+      "topk": 3
+    }
+  ]
+}

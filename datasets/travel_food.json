@@ -1,0 +1,121 @@
+{
+  "name": "travel_food_cn_en",
+  "description": "城市旅行与餐饮语料，中文为主，含少量英文文档。",
+  "docs": [
+    {
+      "id": "travel_001",
+      "lang": "zh",
+      "text": "成都三天路线可安排：宽窄巷子、人民公园、武侯祠和夜晚锦里，节奏相对轻松。"
+    },
+    {
+      "id": "travel_002",
+      "lang": "zh",
+      "text": "西安回民街用餐建议先看明码标价，避开拉客过于积极的店，优先本地人排队店。"
+    },
+    {
+      "id": "travel_003",
+      "lang": "zh",
+      "text": "高铁站内换乘建议至少预留 20 到 30 分钟，节假日和大站应再增加缓冲时间。"
+    },
+    {
+      "id": "travel_004",
+      "lang": "en",
+      "text": "Carry a reusable water bottle while traveling to reduce plastic waste and save money."
+    },
+    {
+      "id": "travel_005",
+      "lang": "zh",
+      "text": "北京胡同骑行更适合清晨出发，避开机动车高峰，路线尽量选单行辅路。"
+    },
+    {
+      "id": "travel_006",
+      "lang": "zh",
+      "text": "日本自由行常用交通卡包括 Suica 和 ICOCA，进出站刷卡比单次购票更省时。"
+    },
+    {
+      "id": "travel_007",
+      "lang": "zh",
+      "text": "对坚果过敏的人点餐前应主动说明过敏源，并确认酱料和甜点是否含坚果成分。"
+    },
+    {
+      "id": "travel_008",
+      "lang": "en",
+      "text": "Red-eye flights are best for travelers who can sleep on planes and want to maximize daytime activities."
+    },
+    {
+      "id": "travel_009",
+      "lang": "zh",
+      "text": "第一次吃重庆火锅可以先选微辣锅底，再逐步加辣，通常更容易适应。"
+    },
+    {
+      "id": "travel_010",
+      "lang": "zh",
+      "text": "上海雨天 citywalk 可以调整为博物馆、美术馆和室内书店线路。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "travel_q01",
+      "direction": "en->zh",
+      "text": "How much transfer time should I leave between high-speed trains?",
+      "expected_doc_ids": ["travel_003"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q02",
+      "direction": "zh->en",
+      "text": "旅行时怎么减少一次性塑料瓶的使用？",
+      "expected_doc_ids": ["travel_004"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q03",
+      "direction": "zh->zh",
+      "text": "去日本自由行，Suica 和 ICOCA 这种交通卡有必要吗？",
+      "expected_doc_ids": ["travel_006"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q04",
+      "direction": "en->zh",
+      "text": "I am sensitive to spicy food, can I start with mild Chongqing hotpot?",
+      "expected_doc_ids": ["travel_009"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q05",
+      "direction": "zh->zh",
+      "text": "第一次去成都玩三天，行程怎么排更轻松？",
+      "expected_doc_ids": ["travel_001"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q06",
+      "direction": "zh->en",
+      "text": "夜航班更适合哪类旅客？",
+      "expected_doc_ids": ["travel_008"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q07",
+      "direction": "en->zh",
+      "text": "How should I ask restaurants about nut allergy risk?",
+      "expected_doc_ids": ["travel_007"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q08",
+      "direction": "zh->zh",
+      "text": "上海下雨天还能怎么安排 citywalk？",
+      "expected_doc_ids": ["travel_010"],
+      "topk": 3
+    },
+    {
+      "id": "travel_q09",
+      "direction": "en->zh",
+      "text": "Is early morning a good time for hutong cycling in Beijing?",
+      "expected_doc_ids": ["travel_005"],
+      "topk": 3
+    }
+  ]
+}

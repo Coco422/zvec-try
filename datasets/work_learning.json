@@ -1,0 +1,128 @@
+{
+  "name": "work_learning_cn_en",
+  "description": "工作方法与学习方法语料，覆盖工程协作、面试与知识管理。",
+  "docs": [
+    {
+      "id": "work_001",
+      "lang": "zh",
+      "text": "番茄工作法常见节奏是 25 分钟专注加 5 分钟休息，连续四轮后进行一次长休息。"
+    },
+    {
+      "id": "work_002",
+      "lang": "zh",
+      "text": "高质量周报通常包括目标、进展、风险阻塞和下周计划，避免只写流水账。"
+    },
+    {
+      "id": "work_003",
+      "lang": "zh",
+      "text": "SQL 索引在高频过滤字段上更有效，复合索引要注意最左前缀匹配原则。"
+    },
+    {
+      "id": "work_004",
+      "lang": "en",
+      "text": "Spaced repetition improves long-term memory by reviewing information at expanding intervals."
+    },
+    {
+      "id": "work_005",
+      "lang": "zh",
+      "text": "Git 提交信息可采用 Conventional Commits，如 feat、fix、docs，便于自动生成变更日志。"
+    },
+    {
+      "id": "work_006",
+      "lang": "zh",
+      "text": "行为面试可使用 STAR 结构回答：情境、任务、行动、结果，重点突出个人贡献。"
+    },
+    {
+      "id": "work_007",
+      "lang": "zh",
+      "text": "RAG 检索效果差时可先检查 chunk 切分、embedding 模型匹配和 rerank 阶段配置。"
+    },
+    {
+      "id": "work_008",
+      "lang": "en",
+      "text": "Pair programming works best when driver and navigator roles are explicit and switched regularly."
+    },
+    {
+      "id": "work_009",
+      "lang": "zh",
+      "text": "会议纪要应明确行动项负责人和截止日期，否则任务很难真正落地。"
+    },
+    {
+      "id": "work_010",
+      "lang": "zh",
+      "text": "Python 项目应使用虚拟环境隔离依赖，并通过锁文件固定版本以提升可复现性。"
+    }
+  ],
+  "queries": [
+    {
+      "id": "work_q01",
+      "direction": "en->zh",
+      "text": "How should I standardize git commit messages for changelog generation?",
+      "expected_doc_ids": ["work_005"],
+      "topk": 3
+    },
+    {
+      "id": "work_q02",
+      "direction": "zh->en",
+      "text": "背单词总是忘，间隔重复法的核心是什么？",
+      "expected_doc_ids": ["work_004"],
+      "topk": 3
+    },
+    {
+      "id": "work_q03",
+      "direction": "en->zh",
+      "text": "What must be included in meeting minutes to ensure follow-through?",
+      "expected_doc_ids": ["work_009"],
+      "topk": 3
+    },
+    {
+      "id": "work_q04",
+      "direction": "zh->zh",
+      "text": "RAG 的召回结果很差，应该优先排查哪些环节？",
+      "expected_doc_ids": ["work_007"],
+      "topk": 3
+    },
+    {
+      "id": "work_q05",
+      "direction": "en->zh",
+      "text": "Which framework helps structure behavioral interview answers?",
+      "expected_doc_ids": ["work_006"],
+      "topk": 3
+    },
+    {
+      "id": "work_q06",
+      "direction": "zh->zh",
+      "text": "Python 项目怎么隔离依赖并保证环境可复现？",
+      "expected_doc_ids": ["work_010"],
+      "topk": 3
+    },
+    {
+      "id": "work_q07",
+      "direction": "zh->zh",
+      "text": "番茄钟法具体应该怎么安排专注和休息？",
+      "expected_doc_ids": ["work_001"],
+      "topk": 3
+    },
+    {
+      "id": "work_q08",
+      "direction": "en->en",
+      "text": "In pair programming, why should driver and navigator roles rotate?",
+      "expected_doc_ids": ["work_008"],
+      "topk": 3
+    },
+    {
+      "id": "work_q09",
+      "direction": "zh->zh",
+      "text": "周报写哪些模块能让主管快速看到重点？",
+      "expected_doc_ids": ["work_002"],
+      "topk": 3
+    },
+    {
+      "id": "work_q10",
+      "direction": "en->zh",
+      "text": "When does a composite SQL index fail due to leftmost prefix rules?",
+      "expected_doc_ids": ["work_003"],
+      "topk": 3
+    }
+  ]
+}
