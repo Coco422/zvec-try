@@ -1,4 +1,6 @@
-## 使用 uv 管理项目依赖
+# zvec 浅尝
+
+> 使用 uv 管理项目依赖
 
 ## 第三方api相关文档
 
@@ -13,11 +15,34 @@ https://help.aliyun.com/zh/model-studio/embedding#90ac73310c79m
 ## 目标测试向量数据库和相关文档
 
 测试 zvec 向量数据库效果
-相关链接
-https://github.com/alibaba/zvec
-https://zvec.org/en/docs/quickstart/
-https://zvec.org/en/docs/embedding/
-https://zvec.org/api-reference/python/
+以下内容以官方文档为准：
+
+### 官方入口
+
+- GitHub 仓库：https://github.com/alibaba/zvec
+- 官网首页：https://zvec.org/en/
+- 文档总览（Overview）：https://zvec.org/en/docs
+- API 总览（Python / Node.js）：https://zvec.org/en/api-reference/
+
+### 快速开始与建模
+
+- Quickstart：https://zvec.org/en/docs/quickstart/
+- Data Modeling（Collection / Doc / Schema）：https://zvec.org/en/docs/concepts/data-modeling/
+- Vector Index（Flat / HNSW / IVF）：https://zvec.org/en/docs/concepts/vector-index/
+- Inverted Index：https://zvec.org/en/docs/concepts/inverted-index
+
+### 数据操作与查询
+
+- Upsert：https://zvec.org/en/docs/data-operations/upsert
+- Conditional Filtering：https://zvec.org/en/docs/data-operations/query/filter
+
+### API 参考（直链）
+
+- Python API： https://zvec.org/api-reference/python/
+- Python Collection 类： https://zvec.org/api-reference/collection/
+- Node.js API： https://zvec.org/api-reference/nodejs/
+- Node.js `ZVecCollection`： https://zvec.org/api-reference/nodejs/classes/ZVecCollection.html
+- Node.js `ZVecCollectionSchema`： https://zvec.org/api-reference/nodejs/classes/ZVecCollectionSchema.html
 
 ## 本地配置
 
